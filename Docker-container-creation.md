@@ -17,7 +17,7 @@ RUN service ssh start
 docker build -t $IMAGE ./
 ```
 ```bash
-sudo docker run -d -it --gpus all --ipc=host -v $SERVERHOMEDIR:/root -p $IPADDR:22 --name $NAME $IMAGE
+sudo docker run -d -it --gpus all --ipc=host -v $SERVERHOMEDIR:/root -p $PORT:22 --name $NAME $IMAGE
 ```
 
 ```bash
@@ -37,4 +37,14 @@ service ssh restart
 
 ```bash
 docker ps -a
+```
+
+## Let the user know
+### Example
+```
+아래와 같이 GPU 서버 접속을 위한 도커 컨테이너 생성이 완료되어 알려드립니다.
+초기 비밀번호는 1234 이며 passwd root 로 비밀번호 변경 후 사용하시기 바랍니다.
+
+ssh root@$SERVERIP -p $PORT
+passwd root
 ```
