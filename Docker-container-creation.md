@@ -1,4 +1,10 @@
 ## Create a Dockerfile
+
+```bash
+mkdir ~/dockerfiles
+vi ~/dockerfiles/Dockerfile
+```
+
 ### Example
 ```python
 FROM nvidia/cuda:12.2.0-devel-ubuntu20.04
@@ -14,6 +20,8 @@ RUN service ssh start
 
 ## Create a docker container
 ```bash
+# inside ~/dockerfiles
+
 docker build -t $IMAGE ./
 ```
 ```bash
