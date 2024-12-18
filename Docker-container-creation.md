@@ -25,7 +25,7 @@ RUN service ssh start
 docker build -t $IMAGE ./
 ```
 ```bash
-sudo docker run -d -it --gpus all --ipc=host -v $SERVERHOMEDIR:/ -p $PORT:22 --name $NAME $IMAGE
+sudo docker run -d -it --gpus all --ipc=host -v $MOUNTPOINT:/ -p $PORT:22 --name $NAME $IMAGE
 ```
 
 ```bash
