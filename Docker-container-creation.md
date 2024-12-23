@@ -25,7 +25,9 @@ RUN service ssh start
 docker build -t $IMAGE ./
 ```
 ```bash
-sudo docker run -d -it --gpus all --ipc=host -v $MOUNTPOINT:/ -p $PORT:22 --name $NAME $IMAGE
+sudo docker run -d -it --gpus all --ipc=host -v $MOUNTPOINT:/root -p $PORT:22 --name $NAME $IMAGE
+
+# example) sudo docker run -d -it --gpus all --ipc=host -v /media/data-24t/root-dirs/my:/root -v /media/data-24t/data-dirs/my:/root/data-24t -p 50000:22 --name my cuda12.1.0_ubuntu20.04
 ```
 
 ```bash
