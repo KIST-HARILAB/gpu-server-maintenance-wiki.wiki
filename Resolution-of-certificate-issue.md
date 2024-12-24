@@ -33,3 +33,12 @@ To remove a certificate that you added to your system's trusted CA certificates,
     The `--fresh` option removes all existing certificates and reprocesses the ones still present in the directory.
 
 After completing these steps, the certificate will be removed from your system's trusted CA certificates.
+
+## Environment path
+
+If an error still occurs while running a program using a library like _wandb_, add the following lines to the _~/.bashrc_ file.
+
+```
+export SSL_CERT_DIR="/etc/ssl/certs"
+export REQUESTS_CA_BUNDLE="/etc/ssl/certs/ca-certificates.crt"
+```
