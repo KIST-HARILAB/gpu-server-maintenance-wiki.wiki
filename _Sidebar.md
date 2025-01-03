@@ -21,3 +21,4 @@
 ---
 * [**Resolution of certificate issue**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Resolution-of-certificate-issue)
 * [**IsaacLab installation**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/IsaacLab-installation)
+* [**GPU power issue**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/GPU-power-issue)
