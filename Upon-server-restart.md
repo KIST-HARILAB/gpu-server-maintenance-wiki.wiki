@@ -1,4 +1,4 @@
-## Start all the docker containers
+## [_NO NEED_] Start all the docker containers 
 ```bash
 docker start $(docker ps -a -q)
 ```
