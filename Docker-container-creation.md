@@ -49,6 +49,11 @@ service ssh restart
 docker ps -a
 ```
 
+## Set the automatic restart policy
+```bash
+docker update --restart always $(docker ps -q)
+```
+
 ## Let the user know
 ### Example
 ```
