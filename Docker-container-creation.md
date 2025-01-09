@@ -7,15 +7,26 @@ vi ~/dockerfiles/Dockerfile
 
 ### Example
 ```python
-FROM nvidia/cuda:12.2.0-devel-ubuntu20.04
+FROM nvidia/cuda:12.6.3-devel-ubuntu22.04
 
 ARG DEBIAN_FRONTEND=noninteractive
-RUN apt-get update && apt-get install -y openssh-server sudo vim
-RUN apt-get update && apt-get install ffmpeg libsm6 libxext6  -y
+RUN apt-get update && apt-get install -y openssh-server sudo vim bash ffmpeg libsm6 libxext6
+
+RUN mkdir /var/run/sshd
+
+RUN echo "1234" | sudo -S sh -c 'echo "root:1234" | chpasswd'
+RUN sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd_config
+
+RUN sed 's@session\s*required\s*pam_loginuid.so@session optional pam_loginuid.so@g' -i /etc/pam.d/sshd
+
+ENV NOTVISIBLE="in users profile"
+RUN echo "export VISIBLE=now" >> /etc/profile
 
 EXPOSE 22
 
 RUN service ssh start
+
+CMD ["/usr/sbin/sshd", "-D"]
 ```
 
 ## Create a docker container
@@ -25,33 +36,13 @@ RUN service ssh start
 docker build -t $IMAGE ./
 ```
 ```bash
-sudo docker run -d -it --gpus all --ipc=host -v $MOUNTPOINT:/root -p $PORT:22 --name $NAME $IMAGE
+sudo docker run --restart=always -d -it --gpus all --ipc=host -v $MOUNTPOINT:/root -p $PORT:22 --name $NAME $IMAGE
 
-# example) sudo docker run -d -it --gpus all --ipc=host -v /media/data-24t/root-dirs/my:/root -v /media/data-24t/data-dirs/my:/root/data-24t -p 50000:22 --name my cuda12.1.0_ubuntu20.04
-```
-
-```bash
-docker exec -it $NAME /bin/bash
-```
-```bash
-# inside the container
-
-# setting password 1234
-passwd root 
-
-# uncomment and yes to root login
-vi /etc/ssh/sshd_config
-
-service ssh restart
+# example) sudo docker run --restart=always -d -it --gpus all --ipc=host -v /media/data-24t/root-dirs/my:/root -v /media/data-24t/data-dirs/my:/root/data-24t -p 50000:22 --name my cuda12.1.0_ubuntu20.04
 ```
 
 ```bash
 docker ps -a
-```
-
-## Set the automatic restart policy
-```bash
-docker update --restart always $(docker ps -q)
 ```
 
 ## Let the user know
