@@ -8,7 +8,7 @@
   2. [Create a docker container](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Docker-container-creation#create-a-docker-container)
   3. [Let the user know](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Docker-container-creation#let-the-user-know)
 
-## [Upon server restart](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Upon-server-restart)
+## [If docker is not entered](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/If-docker-is-not-entered)
   1. [Start all the docker containers](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Upon-server-restart#start-all-the-docker-containers)
   2. [Start ssh service](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Upon-server-restart#start-ssh-service)
 
