@@ -10,7 +10,10 @@ passwd $USER
 [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
 
 ```
-sudo apt-get updatesudo apt-get install ca-certificates curlsudo install -m 0755 -d /etc/apt/keyrings
+sudo apt-get update
+```
+```
+sudo apt-get install ca-certificates curlsudo install -m 0755 -d /etc/apt/keyrings
 ```
 ```
 sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.ascsudo chmod a+r /etc/apt/keyrings/docker.asc
