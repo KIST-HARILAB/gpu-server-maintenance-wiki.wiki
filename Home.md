@@ -1,5 +1,3 @@
-# KIST HARILAB GPU Server Maintenance Wiki
-
 ## [Initial server setup](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Initial-server-setup)
   1. [Add admin user](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Initial-server-setup#add-admin-user)
   2. [Install docker](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Initial-server-setup#install-docker)
@@ -23,3 +21,4 @@
 * [**Docker container connection issue**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Docker-container-connection-issue)
 * [**Automation on restart**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Automation-on-restart)
 * [**Mount a new HDD**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Mount-a-new-HDD)
+* [**Mount a new directory to the existing docker container**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Mount-a-new-directory-to-the-existing-docker-container)
