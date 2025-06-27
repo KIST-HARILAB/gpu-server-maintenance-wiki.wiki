@@ -20,3 +20,4 @@
 * [**GPU power issue**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/GPU-power-issue)
 * [**Docker container connection issue**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Docker-container-connection-issue)
 * [**Automation on restart**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Automation-on-restart)
+* [**Mount a new HDD**](https://github.com/KIST-HARILAB/gpu-server-maintenance-wiki/wiki/Mount-a-new-HDD)
