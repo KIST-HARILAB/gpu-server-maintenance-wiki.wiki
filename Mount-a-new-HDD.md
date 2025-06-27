@@ -25,5 +25,8 @@ Add the line
 ```bash
 /dev/sdb    /data    ext4    defaults    0    0
 ```
-
+Check
+```bash
+sudo mount -a
+```
 
