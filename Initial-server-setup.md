@@ -1,3 +1,8 @@
+## ssh port (after editing /etc/ssh/sshd_config adding `port $ADDR`)
+```
+sudo ufw allow $ADDR
+```
+
 ## Add admin user
 ```
 useradd -m $USER -g sudo -s /bin/bash
