@@ -1,4 +1,5 @@
-## ssh port (after editing /etc/ssh/sshd_config adding `port $ADDR`)
+## ssh port 
+(after editing /etc/ssh/sshd_config adding `port $ADDR`)
 ```
 sudo ufw allow $ADDR
 ```
