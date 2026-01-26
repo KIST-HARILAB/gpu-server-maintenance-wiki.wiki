@@ -7,10 +7,15 @@ vi ~/dockerfiles/Dockerfile
 
 ### Example
 ```python
-FROM nvidia/cuda:12.6.3-devel-ubuntu22.04
+FROM nvidia/cuda:12.2.2-devel-ubuntu22.04
 
 ARG DEBIAN_FRONTEND=noninteractive
-RUN apt-get update && apt-get install -y openssh-server sudo vim bash ffmpeg libsm6 libxext6
+
+RUN sed -i 's/archive.ubuntu.com/mirror.kakao.com/g' /etc/apt/sources.list && \
+    sed -i 's/security.ubuntu.com/mirror.kakao.com/g' /etc/apt/sources.list
+
+RUN apt-get update && apt-get install -y openssh-server sudo vim ffmpeg libsm6 libxext6 \
+    && rm -rf /var/lib/apt/lists/*
 
 RUN mkdir /var/run/sshd
 
