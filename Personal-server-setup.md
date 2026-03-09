@@ -16,7 +16,13 @@ passwd $USER
 
 # uncomment the root login
 vi /etc/ssh/sshd_config
+
+# before ubuntu 22.10
 sudo service ssh restart
+
+# after ubuntu 22.10
+sudo systemctl daemon-reload
+sudo systemctl restart ssh.socket
 ```
 
 ## Install conda
